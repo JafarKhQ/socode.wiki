@@ -3,7 +3,7 @@
 1. Download MongoDB from [HERE](https://www.mongodb.org/downloads#production)
 2. Download some Mongo management tool. For example [Robomongo](http://robomongo.org/)
 3. Extract MongoDB somewhere
-4. Run it from cmd using MongoDB\Server\3.0\bin\mongod.exe --noAuth
+4. Run it from cmd using MongoDB\Server\3.0\bin\mongod.exe --noauth
 5. Open another cmd window and run MongoDB\Server\3.0\bin\mongo.exe (without d)
 6. Type command: `use socodeDB`
 7. Next type command: `db.createUser(
